@@ -18,6 +18,6 @@
 
 **Далі:**
 
-- **[Портфоліо — повний список проєктів](https://github.com/Faneraiy14/portfolio)**
+- **[Портфоліо — повний список проєктів](https://github.com/Faneraiy14/portfolio/blob/main/README.uk.md)**
 - **[Про Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md)**
 
