@@ -1,5 +1,7 @@
 ### Привіт, я Святослав
 
+*[English](README.en.md)*
+
 > Nyxilum не є зареєстрованою компанією, це назва для моїх проєктів — мій особистий бренд, під яким я їх випускаю.
 
 Пишу свої інструменти від самого низу: власну мову програмування, операційну систему, рушій для гри,
@@ -19,8 +21,3 @@
 - **[Портфоліо — повний список проєктів](https://github.com/Faneraiy14/portfolio)**
 - **[Про Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md)**
 
----
-
-*English:* Hi, I'm Sviatoslav. Nyxilum is not a registered company; it's the name I use for my projects.
-I build my own tools from the ground up: a programming language, an operating system, a game engine and desktop apps.
-See the **[portfolio](https://github.com/Faneraiy14/portfolio/blob/main/README.md)** and **[About Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md)**.
